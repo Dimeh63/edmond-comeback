@@ -1,10 +1,73 @@
-:root { --bg: #0e0b08; --text: #e8dcc8; --accent: #c5a059; }
+:root {
+  --bg: #0a0908;
+  --text: #e8dcc8;
+  --accent: #c5a059;
+  --accent-soft: #a08040;
+}
 * { margin:0; padding:0; box-sizing: border-box; }
-body { font-family: 'Georgia', serif; background: var(--bg); color: var(--text); line-height: 1.6; max-width: 800px; margin: 0 auto; padding: 2rem; }
-header { text-align: center; margin-bottom: 3rem; border-bottom: 1px solid var(--accent); padding-bottom: 1rem; }
-h1 { font-size: 2.2rem; color: var(--accent); margin-bottom: .5rem; letter-spacing: .5px; }
-h2 { color: var(--accent); margin: 2rem 0 1rem; font-size: 1.6rem; border-bottom: 1px solid #332; padding-bottom: .5rem; }
+body {
+  font-family: 'Georgia', serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+  max-width: 840px;
+  margin: 0 auto;
+  padding: 2.5rem 1.5rem;
+}
+header {
+  text-align: center;
+  margin-bottom: 3rem;
+  border-bottom: 1px solid var(--accent);
+  padding-bottom: 1.5rem;
+}
+.monogram {
+  font-size: 4rem;
+  color: var(--accent);
+  font-family: 'Times New Roman', serif;
+  font-weight: bold;
+  letter-spacing: .2em;
+  margin-bottom: .5rem;
+}
+h1 {
+  font-size: 2.2rem;
+  color: var(--accent);
+  margin-bottom: .5rem;
+  letter-spacing: .5px;
+  text-transform: uppercase;
+}
+.tagline {
+  color: #b8a888;
+  font-style: italic;
+  font-size: 1.1rem;
+}
+h2 {
+  color: var(--accent);
+  margin: 2.5rem 0 1rem;
+  font-size: 1.7rem;
+  border-bottom: 1px solid #332;
+  padding-bottom: .5rem;
+}
 p { margin-bottom: 1rem; }
 ul { margin-left: 1.5rem; margin-bottom: 1.5rem; }
-code { background: #222; padding: .15rem .3rem; border-radius: 3px; font-family: 'Courier New', monospace; }
-footer { margin-top: 4rem; text-align: center; font-size: .8rem; color: #888; border-top: 1px solid #332; padding-top: 1rem; }
+code {
+  background: #222;
+  padding: .15rem .3rem;
+  border-radius: 3px;
+  font-family: 'Courier New', monospace;
+  color: var(--accent);
+}
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+a:hover { text-decoration: underline; }
+.small { font-size: .85rem; color: #888; }
+footer {
+  margin-top: 4rem;
+  text-align: center;
+  font-size: .85rem;
+  color: #888;
+  border-top: 1px solid #332;
+  padding-top: 1rem;
+}
+footer a { color: var(--accent-soft); }
